@@ -1,1 +1,1 @@
-obst_goal_C
+nobst_goal_C
